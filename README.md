@@ -28,13 +28,13 @@ Páginas e sites estáticos: PagTributo, Blog, Indecor, HdcHost e Site Instagram
 Interatividade e lógica: Página do iPhone 13 Pro, Formulário de Aluno, Calculadora de IMC e Tabuada.
 ➡️ [javascript-exercicios](https://github.com/grazielle-moura-de-souza/javascript-exercicios)
 
-### 🟢 Node.js
+### 🟢 Programação Web (Node.js)
 CRUD com Node.js, Express e MySQL.
-➡️ *em breve*
+➡️ [programa-o-web](https://github.com/grazielle-moura-de-souza/programa-o-web)
 
 ### 📱 Mobile (React Native)
 Olho no Bolso e Agenda do Estudante.
-➡️ *em breve*
+➡️ [mobile-react-native](https://github.com/grazielle-moura-de-souza/mobile-react-native)
 
 ### 🗄️ Banco de dados
 Consultas SQL em MySQL e PostgreSQL, relatórios com Jasper Studio.
